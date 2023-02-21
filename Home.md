@@ -1,4 +1,4 @@
-Welcome to the Questable wiki!
+Welcome to the Questable wiki! This wiki is for storing important resources related to the development and operation of Questable. See the sidebar for description of page content.
 ## Quick links
 * [Database diagram](https://lucid.app/lucidchart/84a5f8af-49fd-4dac-8bdf-e5359f23e7cd/edit?viewport_loc=1704%2C37%2C1192%2C625%2C0_0&invitationId=inv_266a2ab9-176a-48f3-a437-fe2826087282)
 	* Contains the schema for the Firebase backend. At the moment this covers both present and yet-to-be-implemented functionality.
