@@ -9,6 +9,7 @@ This page is for compiling important resources/references for developing on Ques
 ### React
 > Our frontend JS framework!
 * [Beta documentation](https://beta.reactjs.org) is most helpful
+* React documentation on [composition](https://reactjs.org/docs/composition-vs-inheritance.html)
 ### Firebase
 #### Cloud Firestore
 > Our database
@@ -21,6 +22,7 @@ This page is for compiling important resources/references for developing on Ques
 * [MUI Documentation](https://mui.com/material-ui/getting-started/overview/) 
 	* Make sure you're on v5 docs and not v4 docs!
 	* Generally the condensed code snippets in the documentation are enough for understanding the components, but you can click `<>` to view detailed source code in Typescript and/or Javascript
+* MUI [guide](https://mui.com/material-ui/customization/how-to-customize/) to creating reusable components and utilizing app-wide theming
 ### Other important packages
 #### React Query v3
 > Hooks for fetching and managing 3rd party data (Firebase, APIs)
