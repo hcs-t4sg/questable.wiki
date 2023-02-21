@@ -2,8 +2,10 @@ This page is for documenting notable bugs and solutions encountered during Quest
 
 Template entry:
 
-**Error Message**
+###### Error Message
+
 Solution text here
+
 > Paste reference(s) here
 
 ---
