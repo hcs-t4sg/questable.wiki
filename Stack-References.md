@@ -1,4 +1,4 @@
-This page is for compiling important resources/references for developing on Questable's tech stack!
+This page is for compiling important resources/references for Questable's tech stack!
 
 ---
 ## Tech Stack
