@@ -3,8 +3,10 @@ This page is for documenting notable bugs and solutions encountered during Quest
 Template entry:
 
 > **Error Message**
+> 
 > **Solution:**
 > Solution text here
+> 
 > **References:**
 > Paste reference links here
 
