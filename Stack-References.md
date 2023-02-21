@@ -3,7 +3,7 @@ This page is for compiling important resources/references for developing on Ques
 ---
 ## Tech Stack
 ### Javascript/Typescript
-Our stack language!
+> Our stack language!
 * [Typescript Documentation](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
 * [TS in 100 seconds](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=video&cd=&cad=rja&uact=8&ved=2ahUKEwjN3cqGuY79AhWKE1kFHYtdAlkQtwJ6BAgJEAI&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DzQnBQ4tB3ZA&usg=AOvVaw1iy4LRy3OK_iN9zbe6MJKl)
 ### React
