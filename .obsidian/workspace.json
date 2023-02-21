@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Stack-References.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": true
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Stack-References.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Stack-References.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Stack-References.md"
+                "file": "_Sidebar.md"
               }
             }
           },
@@ -182,9 +182,9 @@
   "active": "d01b905b75138358",
   "lastOpenFiles": [
     "Bugfixing-References.md",
-    "Design-References.md",
     "Home.md",
     "Stack-References.md",
+    "Design-References.md",
     "Development-References.md"
   ]
 }
