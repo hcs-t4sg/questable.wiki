@@ -25,14 +25,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Development-References.md",
+                "file": "Stack-References.md",
+                "mode": "source",
+                "source": true
+              }
+            }
+          },
+          {
+            "id": "0aebc8e295b620dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Bugfixing-References.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -98,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Development-References.md",
+                "file": "Bugfixing-References.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Development-References.md",
+                "file": "Bugfixing-References.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Development-References.md"
+                "file": "Bugfixing-References.md"
               }
             }
           },
@@ -167,10 +179,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "d01b905b75138358",
+  "active": "0aebc8e295b620dc",
   "lastOpenFiles": [
+    "Design-References.md",
+    "Home.md",
     "Stack-References.md",
-    "Bugfixing-References.md",
-    "Home.md"
+    "Development-References.md",
+    "Bugfixing-References.md"
   ]
 }

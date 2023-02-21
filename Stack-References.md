@@ -1,13 +1,6 @@
 This page is for compiling important resources/references for developing on Questable's tech stack!
 
 ---
-## General
-* [Database diagram](https://lucid.app/lucidchart/84a5f8af-49fd-4dac-8bdf-e5359f23e7cd/edit?viewport_loc=1704%2C37%2C1192%2C625%2C0_0&invitationId=inv_266a2ab9-176a-48f3-a437-fe2826087282)
-	* Contains the schema for the Firebase backend. At the moment this covers both present and yet-to-be-implemented functionality.
-* [Figma](https://www.figma.com/files/project/69509974/Questable?fuid=893746170428728405)
-	* Contains lo-fi and hi-fi designs for reference when implementing features
-* [Project specification](https://docs.google.com/document/d/1zEYQ_8ralRbhlfwCbdIvLIlCnB7eBjLtU0hESD7DCA8/edit?usp=sharing)
-	* High-level description of Questable's base features
 ## Tech Stack
 ### Javascript/Typescript
 > Our stack language!
@@ -28,9 +21,30 @@ This page is for compiling important resources/references for developing on Ques
 * [MUI Documentation](https://mui.com/material-ui/getting-started/overview/) 
 	* Make sure you're on v5 docs and not v4 docs!
 	* Generally the condensed code snippets in the documentation are enough for understanding the components, but you can click `<>` to view detailed source code in Typescript and/or Javascript
+### Other important packages
+#### React Query v3
+> Hooks for fetching and managing 3rd party data (Firebase, APIs)
+* [React Query v3 documentation](https://react-query-v3.tanstack.com) (We are using v3, not v4!)
+* [`react-query-firebase` documentation](https://react-query-firebase.invertase.dev)
+	* `react-query` v3 hooks for working with Firebase (Firebase auth, Firestore database)
+#### Spritesheet animations
+##### `react-responsive-spritesheet`
+> Questable's current spritesheet navigation/animation package. This is pretty old and so it does not work well with modern React state
+* [`react-responsive-spritesheet` documentation](https://github.com/danilosetra/react-responsive-spritesheet)
+##### ReactPixi
+> Future spritesheet naviation/animation package that will integrate well with React state and provide better animations
+* [ReactPixi documentation](https://reactpixi.org)
+#### React Router
+> Client side page routing in React
+* [React Router](https://reactrouter.com/en/main) documentation
 ## API Integrations
+* [What is a REST API?](https://www.easeout.co/blog/2021-11-09-an-introduction-to-rest-apis/)
 ### Google Classroom API
+* [GCR API documentation](https://developers.google.com/classroom/guides/get-started)
 ### Canvas API
+* [Canvas API documentation](https://canvas.instructure.com/doc/api/index.html)
+### Schoology API
+* [Schoology API documentation](https://developers.schoology.com/api)
 ## Future Stack Options
 ### Next.js
 > An industry-grade "extension" of React with several optimizations for more performant webapps
