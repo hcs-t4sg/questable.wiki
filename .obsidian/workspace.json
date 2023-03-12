@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Bugfixing-References.md",
+                "file": "Design-References.md",
                 "mode": "source",
                 "source": false
               }
@@ -109,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Bugfixing-References.md",
+                "file": "Design-References.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -126,7 +126,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Bugfixing-References.md",
+                "file": "Design-References.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -149,7 +149,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Bugfixing-References.md"
+                "file": "Design-References.md"
               }
             }
           },
@@ -180,9 +180,9 @@
   },
   "active": "4f91c76ac621aacb",
   "lastOpenFiles": [
+    "Bugfixing-References.md",
     "Stack-References.md",
     "_Sidebar.md",
-    "Bugfixing-References.md",
     "Development-References.md",
     "Home.md",
     "Design-References.md"
