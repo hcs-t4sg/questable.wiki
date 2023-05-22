@@ -1,9 +1,9 @@
-This page is for providing onboarding guidance to developers who want to work on Questable!
+This page is for providing onboarding guidance to developers who want to work on Questable! This is particularly geared toward SWEs in Harvard Tech for Social Good (T4SG), but may still be helpful to outside developers.
 
 ## Pinned Resources
 
 * [Database diagram](https://lucid.app/lucidchart/84a5f8af-49fd-4dac-8bdf-e5359f23e7cd/edit?viewport_loc=1704%2C37%2C1192%2C625%2C0_0&invitationId=inv_266a2ab9-176a-48f3-a437-fe2826087282)
-  * Contains the schema for the Firebase backend. At the moment this covers both present and yet-to-be-implemented functionality.
+  * Contains the schema for the Firebase backend.
 * [Figma](https://www.figma.com/files/project/69509974/Questable?fuid=893746170428728405)
   * Contains lo-fi and hi-fi designs for reference when implementing features
 * [Project specification](https://docs.google.com/document/d/1zEYQ_8ralRbhlfwCbdIvLIlCnB7eBjLtU0hESD7DCA8/edit?usp=sharing)
@@ -98,17 +98,17 @@ It correctly bundles React in production mode and optimizes the build for the be
 
 * Linting and formatting tools:
 
-  * ESLint: Our Javascript linter. Statically analyzes our code to detect issues in formatting/consistency
-  * Prettier: Our automatic code formatter. Better formatting capabilities than ESLint but doesn't handle quality issues
-  * EditorConfig: Helps VSCode conform to our formatting settings as we code. 
+  * **ESLint:** Our Javascript linter. Statically analyzes our code to detect issues in formatting/consistency
+  * **Prettier:** Our automatic code formatter. Better formatting capabilities than ESLint but doesn't handle quality issues
+  * **EditorConfig:** Helps VSCode conform to our formatting settings as we code. 
 
-  * Husky: Git hooks that auto-lint and format our code when we make a `git commit`
+  * **Husky:** Git hooks that auto-lint and format our code when we make a `git commit`
 
 * Misc:
 
-  * Better Comments: Allows you to add different types of comments like `// TODO` (todo), `// !` (error), `// ?` (question), etc.
-  * Git Blame: Shows who made the last commit to the current line of code in VS Code's bottom status bar
-  * VS Code Liveshare: Allows you to share your codespace with a teammate for working on the same files
+  * **Better Comments:** Allows you to add different types of comments like `// TODO` (todo), `// !` (error), `// ?` (question), etc.
+  * **Git Blame:** Shows who made the last commit to the current line of code in VS Code's bottom status bar
+  * **VS Code Liveshare:** Allows you to share your codespace with a teammate for working on the same files
 
 ## Starter Project
 
@@ -151,9 +151,9 @@ Hopefully this helps you get familiar with the present code and also put some th
 
 Bugs in our code can come from several places:
 
-* ESlint: You have some formatting/quality issues. Reading the error message can help you figure out 
-* Typescript (ts): You have some issues with incompatible or unspecified data types somewhere. These can often be super informative.
+* **ESlint:** You have some formatting/quality issues. Reading the error message can help you figure out 
+* **Typescript (ts):** You have some issues with incompatible or unspecified data types somewhere. These can often be super informative.
   * For instance, are you depending on a value that could possibly be `null`? Are you not passing in all `props` required to a component?
   * The type interfaces are specified in `types.ts`. These help enforce the kind of data we pass around the app and to/from the database, so use them extensively!
   * **Unless absolutely necessary, do not just escape typing errors by using the `any` type!** Typescript errors almost always expose some sort of bug that can arise in production. Avoiding typescript bugs by just using `any` significantly decreases the maintainability of the codebase and will lead to much more challenging bugs in the future.
-* Firebase/React: These bugs pretty much cover everything else, and the error will typically show up in your browser console. Visit your browser console periodically through DevTools to check for bugs, and you can use `console.log` to log values and view them in console.
+* **Firebase/React:** These bugs pretty much cover everything else, and the error will typically show up in your browser console. Visit your browser console periodically through DevTools to check for bugs, and you can use `console.log` to log values and view them in console.

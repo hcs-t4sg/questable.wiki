@@ -8,36 +8,24 @@
         "type": "tabs",
         "children": [
           {
-            "id": "4f91c76ac621aacb",
+            "id": "d01b905b75138358",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Design-References.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
             }
           },
           {
-            "id": "d01b905b75138358",
+            "id": "872aee8edd84dfe6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Design-References.md",
-                "mode": "source",
-                "source": true
-              }
-            }
-          },
-          {
-            "id": "0aebc8e295b620dc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Bugfixing-References.md",
+                "file": "Development-References.md",
                 "mode": "source",
                 "source": false
               }
@@ -117,7 +105,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Design-References.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -134,7 +122,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Design-References.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -157,7 +145,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Design-References.md"
+                "file": "Home.md"
               }
             }
           },
@@ -186,15 +174,15 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "4f91c76ac621aacb",
+  "active": "d01b905b75138358",
   "lastOpenFiles": [
-    "Technical-Onboarding.md",
-    "Stack-References.md",
-    "README.md",
     "Development-References.md",
-    "Design-References.md",
-    "Bugfixing-References.md",
     "Home.md",
-    "_Sidebar.md"
+    "Design-References.md",
+    "Stack-References.md",
+    "Technical-Onboarding.md",
+    "_Sidebar.md",
+    "Bugfixing-References.md",
+    "README.md"
   ]
 }

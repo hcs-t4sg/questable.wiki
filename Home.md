@@ -6,3 +6,8 @@ Welcome to the Questable wiki! This wiki is for storing important resources rela
 	* Contains lo-fi and hi-fi designs for reference when implementing features
 * [Project specification](https://docs.google.com/document/d/1zEYQ_8ralRbhlfwCbdIvLIlCnB7eBjLtU0hESD7DCA8/edit?usp=sharing)
 	* High-level description of Questable's base features
+
+## Contacts
+For technical questions related to Questable, please email matthewsu@college.harvard.edu.
+
+For questions related to business strategy, outreach, or other non-technical questions, please email eileenye@college.harvard.edu.

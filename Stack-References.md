@@ -1,4 +1,4 @@
-This page is for compiling important resources/references for Questable's tech stack!
+This page is for compiling important resources/references for Questable's tech stack! The list of technologies below is not exhaustive, and additional project dependencies can be found in the `package.json` in the repository.
 
 ---
 ## Tech Stack
@@ -39,17 +39,36 @@ This page is for compiling important resources/references for Questable's tech s
 #### React Router
 > Client side page routing in React
 * [React Router](https://reactrouter.com/en/main) documentation
+#### React Quill
+> Rich text editor used in Questable
+* [`react-quill`](https://github.com/zenoamaro/react-quill) documentation
+* Original [Quill.js](https://quilljs.com) documentation
+#### Fuse.js
+> Fuzzy search engine used in Questable
+* [Fuse.js](https://fusejs.io) documentation
+
 ## API Integrations
 * [What is a REST API?](https://www.easeout.co/blog/2021-11-09-an-introduction-to-rest-apis/)
 ### Google Classroom API
 * [GCR API documentation](https://developers.google.com/classroom/guides/get-started)
-### Canvas API
-* [Canvas API documentation](https://canvas.instructure.com/doc/api/index.html)
-### Schoology API
-* [Schoology API documentation](https://developers.schoology.com/api)
+* [Guide](https://developers.google.com/identity/oauth2/web/guides/overview) to webapp authorization using Google Identity Services
+	* As of May 2023, our authorization flow is handled using [google-oauth-gsi](https://www.npmjs.com/package/google-oauth-gsi)
+* [Guide](https://developers.google.com/identity/protocols/oauth2/web-server#httprest_3) to accessing Google API using OAuth 2.0
+
 ## Future Stack Options
 ### Next.js
 > An industry-grade "extension" of React with several optimizations for more performant webapps
 * [Documentation](https://nextjs.org)
 ### Alternate component frameworks
 * Potentially [Chakra UI](https://chakra-ui.com) or [Mantine](https://mantine.dev) or even [Tailwind UI](https://tailwindui.com/components) with [Tailwind CSS](https://tailwindcss.com)
+
+## Development Tools
+### Linting and formatting tools
+* **ESLint:** Our Javascript linter. Statically analyzes our code to detect issues in formatting/consistency
+* **Prettier:** Our automatic code formatter. Better formatting capabilities than ESLint but doesn't handle quality issues
+* **EditorConfig:** Helps VSCode conform to our formatting settings as we code. 
+* **Husky:** Git hooks that auto-lint and format our code when we make a `git commit`
+### Misc. tools
+* **Better Comments:** Allows you to add different types of comments like `// TODO` (todo), `// !` (error), `// ?` (question), etc.
+* **Git Blame:** Shows who made the last commit to the current line of code in VS Code's bottom status bar
+* **VS Code Liveshare:** Allows you to share your codespace with a teammate for working on the same files
