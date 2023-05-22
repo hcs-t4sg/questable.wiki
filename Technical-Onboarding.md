@@ -1,5 +1,6 @@
 This page is for providing onboarding guidance to developers who want to work on Questable! This is particularly geared toward SWEs in Harvard Tech for Social Good (T4SG), but may still be helpful to outside developers.
 
+---
 ## Pinned Resources
 
 * [Database diagram](https://lucid.app/lucidchart/84a5f8af-49fd-4dac-8bdf-e5359f23e7cd/edit?viewport_loc=1704%2C37%2C1192%2C625%2C0_0&invitationId=inv_266a2ab9-176a-48f3-a437-fe2826087282)
@@ -8,7 +9,7 @@ This page is for providing onboarding guidance to developers who want to work on
   * Contains lo-fi and hi-fi designs for reference when implementing features
 * [Project specification](https://docs.google.com/document/d/1zEYQ_8ralRbhlfwCbdIvLIlCnB7eBjLtU0hESD7DCA8/edit?usp=sharing)
   * High-level description of Questable's base features
-
+---
 ## Setup
 
 ### Clone repository
@@ -50,8 +51,12 @@ git clone git@github.com:hcs-t4sg/questable.git
 
    * You don't have to do anything else with the output. Ignore the security vulnerabilities, they're not severe and usually just caused by poor maintenance by package developers.
 
-5. Run `npm start` to start the webapp. You should be able to open and view the app in `localhost` without any bugs.
+5. **Set environment variables.** You should have access to the [Questable Google Drive folder](https://drive.google.com/drive/folders/1VqzpnTNm28n6Yh3GrTMrTjT2eB-QkyHS?usp=share_link). (If not, reach out to a team lead or to the DOEs.) Navigate to the **Environment Variables** folder, download ONLY the `.env.local` file, and place it in the root project folder (usually `questable/`). 
+	* Make sure to keep the **leading period** in the filename (`.env.local`, not `env.local`)! If you need to rename the file, you should be able to do so in the VSCode editor.
+	* Note that this file contains **sensitive API keys that should not be published anywhere**, hence it is in the `.gitignore` and will not be committed to the Git repo whenever you push.
 
+6. Run `npm start` to start the webapp. You should be able to open and view the app in `localhost` without any bugs.
+---
 ## Available Scripts
 
 In the project directory, you can run:
@@ -69,54 +74,19 @@ You may also see any lint errors in the console.
 Builds the app for production to the `build` folder.\
 It correctly bundles React in production mode and optimizes the build for the best performance.
 
+---
 ## Tech and Development Stack Overview + Resources
 
-### Tech Stack
+See the **Stack References** page in our Wiki for more info on the stack and resources.
 
-* Current stack:
-  * Typescript
-    * [Documentation](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
-    * [TS in 100 seconds](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=video&cd=&cad=rja&uact=8&ved=2ahUKEwjN3cqGuY79AhWKE1kFHYtdAlkQtwJ6BAgJEAI&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DzQnBQ4tB3ZA&usg=AOvVaw1iy4LRy3OK_iN9zbe6MJKl)
-  * React
-    * [Beta documentation](https://beta.reactjs.org) is most helpful
-    * Our frontend Javascript framework!
-  * Firebase
-    * [Cloud Firestore](https://firebase.google.com/docs/firestore): Our database
-    * [Firebase Authentication](https://firebase.google.com/docs/auth): Our user authentication framework
-  * MUI
-    * [Documentation](https://mui.com/material-ui/getting-started/overview/) 
-      * Make sure you're on v5 docs and not v4 docs!
-      * Generally the condensed code snippets in the documentation are enough for understanding the components, but you can click `<>` to view detailed source code in Typescript and/or Javascript
-    * Our current component library. We may at some point migrate out of this into a more streamlined, easy-to-use framework (see below)
-* Future stack:
-  * Next.js
-    * [Documentation](https://nextjs.org)
-    * An industry-grade "extension" of React with several optimizations for more performant webapps
-  * Potentially [Chakra UI](https://chakra-ui.com) or [Mantine](https://mantine.dev) or even [Tailwind UI](https://tailwindui.com/components) with [Tailwind CSS](https://tailwindcss.com)
-
-### Development Tools
-
-* Linting and formatting tools:
-
-  * **ESLint:** Our Javascript linter. Statically analyzes our code to detect issues in formatting/consistency
-  * **Prettier:** Our automatic code formatter. Better formatting capabilities than ESLint but doesn't handle quality issues
-  * **EditorConfig:** Helps VSCode conform to our formatting settings as we code. 
-
-  * **Husky:** Git hooks that auto-lint and format our code when we make a `git commit`
-
-* Misc:
-
-  * **Better Comments:** Allows you to add different types of comments like `// TODO` (todo), `// !` (error), `// ?` (question), etc.
-  * **Git Blame:** Shows who made the last commit to the current line of code in VS Code's bottom status bar
-  * **VS Code Liveshare:** Allows you to share your codespace with a teammate for working on the same files
-
+---
 ## Starter Project
 
-Questable moved quite quickly in development last semester, but as a result of the rapid feature implementation there's a decent amount of repetition, redundancy, and inefficiency in our code. These issues will make the code tough to maintain/continue developing on if not addressed. The purpose of this starter project is to help you get familiarized with Questable's codebase and figure out ways we can make it more streamlined.
+The purpose of this starter project is to help you get familiarized with Questable's codebase and figure out ways we can make it more streamlined.
 
 ### Questable-related Reading (15 min)
 
-* Read through the [project specification](https://docs.google.com/document/d/1zEYQ_8ralRbhlfwCbdIvLIlCnB7eBjLtU0hESD7DCA8/edit?usp=sharing) for Questable from last semester, specifically the **MVP0 features** and the **Stretch goals highlighted in green** (those are the ones we got to last semester).
+* Read through the README in the Github repo and spend some time navigating the [live deployment](https://questable.vercel.app) of the webapp.
 * Read the [Guide for SWEs](https://t4sg-wiki.notion.site/Guide-for-SWEs-7701c0ae139b49cfa65f84156c329021) here!
 
 ### Technical Reading (30 min)
@@ -137,16 +107,15 @@ This reading contains info on the React/MUI functionality that will be extremely
   * What `props` are being received from the parent, and what are passed down to children?
   * What `state` variables are maintained in the component and for what purpose?
   * What data is being requested/sent to the database, if any? Is it a one-time query like `getDoc` or a subscription like `onSnapshot`?
-* Now considering your constructed component tree and reading through the codebase, think deeply about the following and write down your thoughts:
+* Now considering your constructed component tree and reading through the codebase, you might also want to think deeply about the following and write down your thoughts:
   * Are there any `props` passed down deep into the component tree that we could lift into global `context` and `reducers`?
   * Is data being queried repetitively from the Firestore database in many components, when it could instead be queried once in a common parent and passed down to children through `props` or `context`?
   * Can some data fetching processes be simplified by writing a custom `hook`?
   * Do any components have similar interfaces/MUI components that we could factor out using composition (`children`) into reusable components?
 
-**Bring your notes + thoughts to our first team meeting** so that we can have a discussion on the specific steps we can take to refactor Questable's codebase! 
-
 Hopefully this helps you get familiar with the present code and also put some thinking into programmatic design and writing maintainable code. Let me know if you have any questions!
 
+---
 ## How to Debug
 
 Bugs in our code can come from several places:

@@ -4,28 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "8e34816a8d649ad6",
+        "id": "7a89b640dfbf7cbb",
         "type": "tabs",
         "children": [
           {
-            "id": "d01b905b75138358",
+            "id": "3032dcd2eaaa213a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "872aee8edd84dfe6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Development-References.md",
+                "file": "Technical-Documentation.md",
                 "mode": "source",
                 "source": false
               }
@@ -105,7 +93,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Technical-Documentation.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -122,7 +110,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Technical-Documentation.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -145,7 +133,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Technical-Documentation.md"
               }
             }
           },
@@ -174,13 +162,16 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "d01b905b75138358",
+  "active": "3032dcd2eaaa213a",
   "lastOpenFiles": [
-    "Development-References.md",
+    "Technical-Onboarding.md",
+    "Stack-References.md",
+    "State-Of-Questable.md",
+    "Technical-Documentation.md",
     "Home.md",
     "Design-References.md",
-    "Stack-References.md",
-    "Technical-Onboarding.md",
+    "().md",
+    "Development-References.md",
     "_Sidebar.md",
     "Bugfixing-References.md",
     "README.md"
