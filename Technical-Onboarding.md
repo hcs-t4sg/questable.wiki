@@ -1,4 +1,4 @@
-# Questable
+This page is for providing onboarding guidance to developers who want to work on Questable!
 
 ## Pinned Resources
 
