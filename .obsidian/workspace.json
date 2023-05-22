@@ -20,18 +20,6 @@
             }
           },
           {
-            "id": "3aa70f34b2a6d8bf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Technical-Onboarding.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "d01b905b75138358",
             "type": "leaf",
             "state": {
@@ -55,8 +43,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -130,7 +117,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Technical-Onboarding.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +133,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Technical-Onboarding.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -169,9 +154,7 @@
             "type": "leaf",
             "state": {
               "type": "outline",
-              "state": {
-                "file": "Technical-Onboarding.md"
-              }
+              "state": {}
             }
           },
           {
@@ -199,10 +182,11 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "3aa70f34b2a6d8bf",
+  "active": "f77a633f4054d1d3",
   "lastOpenFiles": [
-    "Stack-References.md",
     "Technical-Onboarding.md",
+    "README.md",
+    "Stack-References.md",
     "Development-References.md",
     "Design-References.md",
     "Bugfixing-References.md",
