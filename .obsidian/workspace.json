@@ -13,7 +13,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Design-References.md",
+                "file": "Stack-References.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "3aa70f34b2a6d8bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Technical-Onboarding.md",
                 "mode": "source",
                 "source": false
               }
@@ -43,7 +55,8 @@
               }
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -88,6 +101,14 @@
               "type": "starred",
               "state": {}
             }
+          },
+          {
+            "id": "df9df00200eefa55",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
           }
         ]
       }
@@ -109,7 +130,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Design-References.md",
+                "file": "Technical-Onboarding.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -126,7 +147,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Design-References.md",
+                "file": "Technical-Onboarding.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -149,7 +170,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Design-References.md"
+                "file": "Technical-Onboarding.md"
               }
             }
           },
@@ -178,13 +199,14 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "4f91c76ac621aacb",
+  "active": "3aa70f34b2a6d8bf",
   "lastOpenFiles": [
-    "Bugfixing-References.md",
     "Stack-References.md",
-    "_Sidebar.md",
+    "Technical-Onboarding.md",
     "Development-References.md",
+    "Design-References.md",
+    "Bugfixing-References.md",
     "Home.md",
-    "Design-References.md"
+    "_Sidebar.md"
   ]
 }
