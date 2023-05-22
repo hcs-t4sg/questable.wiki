@@ -7,6 +7,7 @@ This page maintains references for Questable's UI/UX design and visual aesthetic
 
 ## Current resources
 Linked is the master [Google Drive folder](https://drive.google.com/drive/folders/1ebly0IaRF-fpQwyI_pbuxaB4FegcJU41?usp=share_link) with all of Questable's available graphic assets. You will need to request access to this folder from T4SG, as some of our assets (see spritepacks below) are purchased from online artists and should not be openly distributed. 
+
 When incorporating new assets into Questable, please be mindful of the assets committed to the (public) Github repository to avoid fully redistributing purchased assets. If purchasing/adding new assets for Questable, please upload these assets to the folder and follow the organization conventions specified below. 
 ### Spritesheets
 For graphics, Questable uses various sprites sourced from online artists. These spritepacks can be accessed in the folder above. The link to each spritepack's original webpage is noted in the description of each Google Drive folder. If the link is overwritten by accident, the spritepack's original webpage can generally be found by Googling the name of the folder + "sprites". 
