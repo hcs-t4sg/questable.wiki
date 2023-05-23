@@ -6,7 +6,7 @@ Welcome to the Questable wiki! This wiki is for storing important resources rela
 * [Figma](https://www.figma.com/files/project/69509974/Questable?fuid=893746170428728405)
 	* Contains lo-fi and hi-fi designs for reference when implementing features
 * [Original project proposal](https://docs.google.com/document/d/1zEYQ_8ralRbhlfwCbdIvLIlCnB7eBjLtU0hESD7DCA8/edit?usp=sharing)
-	* High-level description of the motivation behind Questable and its base features. As of May 2023 the functionality has been significantly expanded, so the first page consisting of the project motivation is the most useful.
+	* High-level description of the motivation behind Questable and its base features. As of May 2023 the functionality has been significantly expanded, but the document still contains some potential stretch goals and ethical considerations.
 * [Google Drive folder](https://drive.google.com/drive/folders/1VqzpnTNm28n6Yh3GrTMrTjT2eB-QkyHS?usp=sharing)
 	* All documentation, important files, and other Questable-related resources. Access to the folder is restricted, but T4SG DOEs should give access to any T4SG members working on Questable.
 
